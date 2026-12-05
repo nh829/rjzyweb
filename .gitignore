@@ -18,7 +18,11 @@ _t.py
 # 本地工具与文档（仅本机使用，不公开到仓库）
 editor/
 数据编辑器.bat
+push-data.bat
 docs/
+
+# 表格素材与导出中间产物
+.sheet-materials/
 
 # 数据编辑器自动备份（不入库）
 editor/.backups/
