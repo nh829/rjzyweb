@@ -350,12 +350,12 @@ var softwareData = [
   },
   {
     id: 1,
-    name: 'Adobe Photoshop',
+    name: 'Photoshop',
     category: 'Adobe',
     platform: 'cross',
     icon: 'fa-paint-brush',
     description: '专业图像处理与设计软件，广泛应用于平面设计、摄影修图、UI/UX 设计、数字绘画等领域。2024 版本带来了 AI 智能填充、神经网络滤镜等革命性功能。',
-    detailDesc: 'Photoshop 是 Adobe 旗下最著名的图像处理软件，广泛应用于平面设计、摄影修图、UI/UX 设计、数字绘画等领域。2024 版本带来了 AI 智能填充、神经网络滤镜等革命性功能。',
+    detailDesc: '著名的图像处理软件，广泛应用于平面设计、摄影修图、UI/UX 设计、数字绘画等领域。2024 版本带来了 AI 智能填充、神经网络滤镜等革命性功能。',
     versions: [
       {
         ver: '2025',
@@ -415,7 +415,7 @@ var softwareData = [
   },
   {
     id: 2,
-    name: 'Adobe Illustrator ',
+    name: 'Illustrator ',
     category: 'Adobe',
     platform: 'cross',
     icon: 'fa-vector-square',
@@ -473,12 +473,12 @@ var softwareData = [
   },
   {
     id: 3,
-    name: 'Adobe Premiere',
+    name: 'Premiere pro',
     category: 'Adobe',
     platform: 'cross',
     icon: 'fa-video',
     description: '专业视频剪辑与后期',
-    detailDesc: 'Premiere Pro 是 Adobe 旗下的专业非线性视频编辑软件，广泛应用于影视剪辑、短视频制作、广告制作等领域，支持几乎所有的视频格式。',
+    detailDesc: '专业非线性视频编辑软件，广泛应用于影视剪辑、短视频制作、广告制作等领域，支持几乎所有的视频格式。',
     versions: [
       {
         ver: '2020',
@@ -486,17 +486,23 @@ var softwareData = [
           {url: 'https://pan.quark.cn/s/8c8eaf4b156f?pwd=fEUY', label: '夸克网盘'},
           {url: 'https://pan.xunlei.com/s/VP42dFFWcZuIo3LoeMMlLonNA1?pwd=x46e', label: '迅雷下载'}
         ]
+      },
+      {
+        ver: '2024',
+        links: [
+          {url: 'https://pan.quark.cn/s/d0bd9cf79441?pwd=PGNx', label: ''}
+        ]
       }
     ]
   },
   {
     id: 4,
-    name: 'Adobe After Effects ',
+    name: 'After Effects ',
     category: 'Adobe',
     platform: 'cross',
     icon: 'fa-film',
     description: '动态图形与视觉特效',
-    detailDesc: 'After Effects 是行业标准的动态图形和视觉特效软件，用于影视后期合成、MG 动画、特效制作、动态图形设计等创意工作。',
+    detailDesc: '标准的动态图形和视觉特效软件，用于影视后期合成、MG 动画、特效制作、动态图形设计等创意工作。',
     versions: [
       {
         ver: '2023',
@@ -509,12 +515,12 @@ var softwareData = [
   },
   {
     id: 5,
-    name: 'Adobe Lightroom',
+    name: 'Lightroom',
     category: 'Adobe',
     platform: 'cross',
     icon: 'fa-camera',
     description: '专业摄影后期调色',
-    detailDesc: 'Lightroom 专为摄影师设计，提供强大的照片组织、管理和后期调色功能，支持 RAW 格式处理和一键预设调色。',
+    detailDesc: '专为摄影师设计，提供强大的照片组织、管理和后期调色功能，支持 RAW 格式处理和一键预设调色。',
     versions: [
       {
         ver: '2024 v7.5',
@@ -538,7 +544,7 @@ var softwareData = [
     platform: 'cross',
     icon: 'fa-drafting-compass',
     description: '计算机辅助设计',
-    detailDesc: 'AutoCAD 是 Autodesk 的旗舰 CAD 软件，广泛应用于建筑、机械、电气、土木等领域的二维绘图和三维建模。',
+    detailDesc: '应用于建筑、机械、电气、土木等领域的二维绘图和三维建模。',
     versions: [
       {
         ver: 'CAD2018',
@@ -742,9 +748,15 @@ var softwareData = [
     detailDesc: 'Microsoft Office 包含 Word、Excel、PowerPoint、Outlook、Access 等核心办公应用，是最主流的办公软件套件。',
     versions: [
       {
-        ver: '2021 专业增强版',
+        ver: '2021 ',
         links: [
           {url: 'https://pan.xunlei.com/s/VP0aY3haSfyPOYNtZv4c2ntLA1?pwd=mri7', label: '迅雷下载'}
+        ]
+      },
+      {
+        ver: '2016 ',
+        links: [
+          {url: 'https://pan.quark.cn/s/2431a5ac7cd6?pwd=t1hr', label: '夸克网盘'}
         ]
       }
     ]
@@ -1475,7 +1487,7 @@ var softwareData = [
       {
         ver: '7.7.1',
         links: [
-          {url: 'https://pan.quark.cn/s/25fc77c3888c?pwd=rDmV', label: ''}
+          {url: 'https://pan.quark.cn/s/25fc77c3888c?pwd=rDmV', label: '夸克网盘'}
         ]
       }
     ]
@@ -1487,7 +1499,7 @@ var softwareData = [
     platform: 'cross',
     icon: 'fa-paint-brush',
     description: 'Audition 是 Adobe 旗下的专业音频工作站软件',
-    detailDesc: 'Audition是 Adobe 旗下的专业音频工作站软件，主要用于音频的录制、编辑、混音、降噪和母带处理。',
+    detailDesc: '专业音频工作站软件，主要用于音频的录制、编辑、混音、降噪和母带处理。',
     versions: [
       {
         ver: 'Audition2022',
@@ -1517,6 +1529,23 @@ var softwareData = [
         ver: '25.6.1 (Mac OS)',
         links: [
           {url: 'https://pan.quark.cn/s/4c5236443a7d?pwd=hn2f', label: '夸克网盘'}
+        ]
+      }
+    ]
+  },
+  {
+    id: 79,
+    name: 'Acrobat DC',
+    category: 'Adobe',
+    platform: 'cross',
+    icon: 'fa-paint-brush',
+    description: 'PDF编辑软件',
+    detailDesc: '专业的 PDF 文档处理软件，用于创建、编辑、转换、签署和共享 PDF 文件。',
+    versions: [
+      {
+        ver: '2022',
+        links: [
+          {url: 'https://pan.quark.cn/s/fe47b52c5eb7?pwd=DSb9', label: '夸克网盘'}
         ]
       }
     ]
